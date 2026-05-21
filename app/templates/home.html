@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block title %}Flask Starter{% endblock %}
+
+{% block content %}
+<section class="card">
+  <div class="badge">Page</div>
+  <h1>{{ headline }}</h1>
+  <p class="lede">{{ message }}</p>
+
+  <form class="form" method="post">
+    <label for="name">Enter your name</label>
+    <div class="form-row">
+      <input id="name" name="name" type="text" placeholder="Ada Lovelace" value="{{ name }}" />
+      <button type="submit">Greet me</button>
+    </div>
+  </form>
+</section>
+{% endblock %}
